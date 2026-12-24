@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "serving_system",
+  "version": "${version}",
+  "name": "上菜系统",
+  "description": "为模拟经营游戏提供统一的食物摆放、分份取食与容器回收系统。",
+  "license": "UNLICENSED",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.servingsystem.ServingSystemMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": ">=26.4 <26.5",
+    "farmersdelight": "*"
+  }
+}
