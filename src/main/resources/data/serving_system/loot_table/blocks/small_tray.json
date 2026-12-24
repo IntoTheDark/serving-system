@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "serving_system:small_tray",
+          "modifier": {
+            "type": "minecraft:copy_custom_data",
+            "source": "block_entity",
+            "ops": [
+              {
+                "source": "serving_slots",
+                "target": "serving_slots",
+                "op": "replace"
+              }
+            ]
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

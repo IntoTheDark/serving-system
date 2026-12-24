@@ -34,3 +34,22 @@ java {
 	sourceCompatibility = JavaVersion.VERSION_25
 	targetCompatibility = JavaVersion.VERSION_25
 }
+
+// Opt-in test fixture, isolated from distributable classes and metadata.
+if (project.hasProperty('servingTest')) {
+	layout.buildDirectory.set(file('build/gametest'))
+	sourceSets.main.java.srcDirs += [file('checks/gametest'), file('examples')]
+	loom.runs.server {
+		runDir 'build/gametest/run'
+		vmArg '-Dfabric-api.gametest'
+		vmArg "-Dfabric-api.gametest.report-file=${layout.buildDirectory.get()}/results.xml"
+	}
+	processResources {
+		doLast {
+			def metadata = new File(destinationDir, 'fabric.mod.json')
+			def json = new groovy.json.JsonSlurper().parse(metadata)
+			json.entrypoints['fabric-gametest'] = ['checks.PlacementTest']
+			metadata.text = groovy.json.JsonOutput.toJson(json)
+		}
+	}
+}

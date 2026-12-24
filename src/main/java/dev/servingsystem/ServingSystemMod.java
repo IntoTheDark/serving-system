@@ -2,6 +2,7 @@ package dev.servingsystem;
 
 import dev.servingsystem.block.FriedRiceBowlBlock;
 import dev.servingsystem.item.ServingPlacementHandler;
+import dev.servingsystem.tray.Trays;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
 import net.minecraft.core.Registry;
@@ -18,7 +19,7 @@ import net.minecraft.world.level.material.PushReaction;
 public final class ServingSystemMod implements ModInitializer {
 	public static final String MOD_ID = "serving_system";
 	public static final ResourceKey<Block> FRIED_RICE_BOWL_KEY = ResourceKey.create(Registries.BLOCK, id("fried_rice_bowl"));
-	public static final Block FRIED_RICE_BOWL = new FriedRiceBowlBlock(
+	public static final FriedRiceBowlBlock FRIED_RICE_BOWL = new FriedRiceBowlBlock(
 		BlockBehaviour.Properties.of()
 			.forceSolidOn()
 			.noOcclusion()
@@ -32,6 +33,7 @@ public final class ServingSystemMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		Registry.register(BuiltInRegistries.BLOCK, FRIED_RICE_BOWL_KEY, FRIED_RICE_BOWL);
+		Trays.register();
 		UseBlockCallback.EVENT.register(ServingPlacementHandler::onUseBlock);
 	}
 

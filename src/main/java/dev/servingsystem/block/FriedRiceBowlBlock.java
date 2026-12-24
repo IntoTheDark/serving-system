@@ -52,6 +52,14 @@ public final class FriedRiceBowlBlock extends RotatedFeastBlock {
 		super(properties, ModItems.FRIED_RICE::get, true, SHAPES, BOWL_SHAPE);
 	}
 
+	public int servings(BlockState state) {
+		return state.getValue(getServingsProperty());
+	}
+
+	public BlockState withServings(BlockState state, int count) {
+		return state.setValue(getServingsProperty(), count);
+	}
+
 	private static VoxelShape join(VoxelShape... shapes) {
 		return Arrays.stream(shapes).reduce((first, second) -> Shapes.join(first, second, BooleanOp.OR)).orElseThrow();
 	}

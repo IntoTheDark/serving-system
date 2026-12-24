@@ -1,3 +1,12 @@
 {
-  "block.serving_system.fried_rice_bowl": "Bowl of Fried Rice"
+  "block.serving_system.fried_rice_bowl": "Bowl of Fried Rice",
+  "item.serving_system.rice_portion_1": "Fried Rice (1/4)",
+  "item.serving_system.rice_portion_2": "Fried Rice (2/4)",
+  "item.serving_system.rice_portion_3": "Fried Rice (3/4)",
+  "item.serving_system.small_tray": "Small Serving Tray",
+  "block.serving_system.small_tray": "Small Serving Tray",
+  "item.serving_system.medium_tray": "Medium Serving Tray",
+  "block.serving_system.medium_tray": "Medium Serving Tray",
+  "item.serving_system.large_tray": "Large Serving Tray",
+  "block.serving_system.large_tray": "Large Serving Tray"
 }

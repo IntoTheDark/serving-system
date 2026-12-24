@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.servingsystem.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "TrayHandsMixin",
+    "TrayArmsMixin",
+    "TrayLayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

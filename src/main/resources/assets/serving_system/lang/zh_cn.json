@@ -1,3 +1,12 @@
 {
-  "block.serving_system.fried_rice_bowl": "碗装炒饭"
+  "block.serving_system.fried_rice_bowl": "碗装炒饭",
+  "item.serving_system.rice_portion_1": "炒饭（剩余 1/4）",
+  "item.serving_system.rice_portion_2": "炒饭（剩余 2/4）",
+  "item.serving_system.rice_portion_3": "炒饭（剩余 3/4）",
+  "item.serving_system.small_tray": "小型托盘",
+  "block.serving_system.small_tray": "小型托盘",
+  "item.serving_system.medium_tray": "中型托盘",
+  "block.serving_system.medium_tray": "中型托盘",
+  "item.serving_system.large_tray": "大型托盘",
+  "block.serving_system.large_tray": "大型托盘"
 }
