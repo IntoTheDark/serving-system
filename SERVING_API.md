@@ -1,10 +1,10 @@
-# Serving System 1.2.0 放置 API
+# Serving System 1.3.0 放置 API
 
 包名为 `dev.servingsystem.api`。模组 ID 为 `serving_system`。运行依赖为 Java 25、Fabric Loader ≥ 0.20.1、对应 Minecraft 版本的 Fabric API 和 Farmer's Delight Refabricated。无需安装 Deco Atlas。这个版本提供判定和事件接口，不包含餐位查找、家具、顾客、订单或投影渲染。
 
 ## 外部模组接入
 
-将对应 Minecraft 版本的 serving-system JAR 放到外部项目 libs 目录。在外部项目的 Gradle dependencies 中加入 `compileOnly files('libs/serving-system-1.2.0-mc26.4.jar')`。26.4.1 使用对应文件名。开发联调时额外将运行版和前置模组放到游戏的 mods 目录。不要把本 API 的类复制进自己的 JAR。
+将对应 Minecraft 版本的 serving-system JAR 放到外部项目 libs 目录。在外部项目的 Gradle dependencies 中加入 `compileOnly files('libs/serving-system-1.3.0-mc26.4.1.jar')`。开发联调时额外将运行版和前置模组放到游戏的 mods 目录。不要把本 API 的类复制进自己的 JAR。
 
 1. 参考 [OptionalIntegration.java](examples/OptionalIntegration.java)，把入口放入自己的 main 初始化器。可在 fabric.mod.json 中用 `"suggests": {"serving_system": ">=1.2.0"}` 声明可选联动。示例面向 1.2.0 及以上，若同时支持旧版还应在加载桥接类前检查版本。
 2. [RestaurantBridge.java](examples/RestaurantBridge.java) 是完整的注册、预览和事件示例。仅在加载了本模组时引用桥接类。两侧都在初始化阶段注册一次。使用自己的命名空间。
@@ -76,19 +76,17 @@ AfterRemove.afterRemove(ServerLevel level, BlockPos pos, BlockState previous) //
 
 ## 构建与复测
 
-使用 JDK 25、Gradle Wrapper 9.9.4、Fabric Loader 0.20.1。将 [农夫乐事 Refabricated 26.4-3.6.32](https://modrinth.com/mod/farmers-delight-refabricated/version/TdhT3zvl) 放在 `libs/FarmersDelight-26.4-3.6.32+refabricated.jar`，源码包不捆绑第三方依赖。以下命令分别运行，两个版本写入相同的 build/libs 路径，切换版本前保存已有产物。
+使用 JDK 25、Gradle Wrapper 9.9.4、Fabric Loader 0.20.1。将 [农夫乐事 Refabricated 26.4-3.6.32](https://modrinth.com/mod/farmers-delight-refabricated/version/TdhT3zvl) 放在 `libs/FarmersDelight-26.4-3.6.32+refabricated.jar`，源码包不捆绑第三方依赖。仅构建 Minecraft 26.4.1。
 
 ```bash
 bash checks/trays.sh
 bash gradlew build
 bash gradlew --no-configuration-cache -PservingTest runServer
-bash gradlew -Pminecraft_version=26.4.1 -Pfabric_api_version=0.170.1+26.4.1 build
-bash gradlew --no-configuration-cache -PservingTest -Pminecraft_version=26.4.1 -Pfabric_api_version=0.170.1+26.4.1 runServer
 ```
 
 测试模式仅用于开发。测试和 examples 在此模式下编译，示例入口不会自动注册。默认构建和发布包不会加载测试或示例。报告写入 build/gametest/results.xml。
 
-### 本次实测范围
+### 1.2.0 历史测试范围
 
 - 26.4 配 Fabric API 0.169.4+26.4，26.4.1 配 0.170.1+26.4.1，分别构建并启动 Fabric GameTest 专用服务端，两次均通过。每次有一个 Minecraft 内置 always_pass 和一个本项目 placement_test_placement，源码包 reports 下附 XML。测试服务发现联网警告未阻止本地测试。
 - 模拟生存玩家在真实服务端世界中调用放置处理器和 BlockItem.useOn。覆盖无提供者实际放置、PASS 预览、重复注册拒绝、注销、高优先级 DENY、同级 ID 排序、炒饭和托盘拒绝后不消耗、UUID 与快照。4 个指定方向 × 4 个玩家朝向 × 5 种物品为 80 次允许放置，逐次比较预览和世界状态，并验证事件计数。包含实际取食减份、切换方向、空碗回收、替换和普通移除。另测无朝向的石头和 90° 偏移。托盘独立检查通过 47,958 种内容组合及四向命中。
@@ -120,5 +118,3 @@ bash gradlew --no-configuration-cache -PservingTest -Pminecraft_version=26.4.1 -
 - checks/gametest/PlacementTest.java
 - examples/OptionalIntegration.java、examples/RestaurantBridge.java
 - SERVING_API.md
-
-源码交付包另附 reports/test-26.4.xml 和 reports/test-26.4.1.xml。

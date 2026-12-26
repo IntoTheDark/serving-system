@@ -84,7 +84,12 @@ public class PlacementTest {
 				register(a, 10, ctx -> ServingPlacementDecision.allow(face, slot));
 				for (var look : Direction.Plane.HORIZONTAL) {
 					player.setYRot(look.toYRot());
-					for (String name : new String[]{"rice_portion_2", "small_tray", "medium_tray", "large_tray", "full"}) {
+					var cases = new java.util.ArrayList<>(java.util.List.of("rice_portion_2", "small_tray", "medium_tray", "large_tray", "full"));
+					int index = 0;
+					for (var meal : dev.servingsystem.tray.MealCatalog.names()) {
+						cases.add(meal + "_portion_" + (1 + index++ % 3));
+					}
+					for (String name : cases) {
 						ItemStack stack = name.equals("full") ? new ItemStack(ModItems.FRIED_RICE.get())
 							: new ItemStack(net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(id(name)));
 						player.setItemInHand(hand, stack);
@@ -96,6 +101,12 @@ public class PlacementTest {
 						count++;
 						var actual = level.getBlockState(pos);
 						test.assertTrue(actual == plan.finalState() && stack.isEmpty() && events[0] == count, "placed " + name);
+						if (actual.getBlock() instanceof dev.servingsystem.block.MealBlock drink) {
+							int remaining = drink.servings(actual);
+							test.assertTrue(remaining == Character.digit(name.charAt(name.length() - 1), 10), "drink portions");
+							drink.useItemOn(ItemStack.EMPTY, actual, level, pos, player, hand, hit);
+							test.assertTrue(drink.servings(level.getBlockState(pos)) == remaining - 1, "sip");
+						}
 						if (actual.is(FRIED_RICE_BOWL)) {
 							test.assertTrue(FRIED_RICE_BOWL.servings(actual) == (name.equals("full") ? 4 : 2), "servings");
 							player.getFoodData().setFoodLevel(5);

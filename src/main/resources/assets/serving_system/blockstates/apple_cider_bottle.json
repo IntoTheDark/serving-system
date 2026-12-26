@@ -1,0 +1,84 @@
+{
+  "variants": {
+    "facing=north,servings=0": {
+      "model": "serving_system:block/apple_cider_bottle_leftovers",
+      "y": 0
+    },
+    "facing=east,servings=0": {
+      "model": "serving_system:block/apple_cider_bottle_leftovers",
+      "y": 90
+    },
+    "facing=south,servings=0": {
+      "model": "serving_system:block/apple_cider_bottle_leftovers",
+      "y": 180
+    },
+    "facing=west,servings=0": {
+      "model": "serving_system:block/apple_cider_bottle_leftovers",
+      "y": 270
+    },
+    "facing=north,servings=1": {
+      "model": "serving_system:block/apple_cider_bottle_stage1",
+      "y": 0
+    },
+    "facing=east,servings=1": {
+      "model": "serving_system:block/apple_cider_bottle_stage1",
+      "y": 90
+    },
+    "facing=south,servings=1": {
+      "model": "serving_system:block/apple_cider_bottle_stage1",
+      "y": 180
+    },
+    "facing=west,servings=1": {
+      "model": "serving_system:block/apple_cider_bottle_stage1",
+      "y": 270
+    },
+    "facing=north,servings=2": {
+      "model": "serving_system:block/apple_cider_bottle_stage2",
+      "y": 0
+    },
+    "facing=east,servings=2": {
+      "model": "serving_system:block/apple_cider_bottle_stage2",
+      "y": 90
+    },
+    "facing=south,servings=2": {
+      "model": "serving_system:block/apple_cider_bottle_stage2",
+      "y": 180
+    },
+    "facing=west,servings=2": {
+      "model": "serving_system:block/apple_cider_bottle_stage2",
+      "y": 270
+    },
+    "facing=north,servings=3": {
+      "model": "serving_system:block/apple_cider_bottle_stage3",
+      "y": 0
+    },
+    "facing=east,servings=3": {
+      "model": "serving_system:block/apple_cider_bottle_stage3",
+      "y": 90
+    },
+    "facing=south,servings=3": {
+      "model": "serving_system:block/apple_cider_bottle_stage3",
+      "y": 180
+    },
+    "facing=west,servings=3": {
+      "model": "serving_system:block/apple_cider_bottle_stage3",
+      "y": 270
+    },
+    "facing=north,servings=4": {
+      "model": "serving_system:block/apple_cider_bottle",
+      "y": 0
+    },
+    "facing=east,servings=4": {
+      "model": "serving_system:block/apple_cider_bottle",
+      "y": 90
+    },
+    "facing=south,servings=4": {
+      "model": "serving_system:block/apple_cider_bottle",
+      "y": 180
+    },
+    "facing=west,servings=4": {
+      "model": "serving_system:block/apple_cider_bottle",
+      "y": 270
+    }
+  }
+}

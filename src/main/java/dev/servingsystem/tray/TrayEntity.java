@@ -12,33 +12,33 @@ import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 
 public final class TrayEntity extends BlockEntity implements RenderDataBlockEntity {
-	private int contents;
+	private long contents;
 
 	public TrayEntity(BlockPos pos, BlockState state) {
 		super(Trays.TYPE, pos, state);
 	}
 
-	public void update(int data) {
+	public void update(long data) {
 		contents = data;
 		setChanged();
 		if (level instanceof ServerLevel server) server.getChunkSource().blockChanged(getBlockPos());
 	}
 
 	@Override
-	public Integer getRenderData() {
+	public Long getRenderData() {
 		return contents;
 	}
 
 	@Override
 	public void saveAdditional(ValueOutput output) {
 		super.saveAdditional(output);
-		output.putInt(Trays.KEY, contents);
+		output.putLong(Trays.KEY, contents);
 	}
 
 	@Override
 	public void loadAdditional(ValueInput input) {
 		super.loadAdditional(input);
-		contents = input.getIntOr(Trays.KEY, 0);
+		contents = input.getLongOr(Trays.KEY, 0);
 		if (level != null && level.isClientSide()) {
 			level.sendBlockUpdated(getBlockPos(), getBlockState(), getBlockState(), 3);
 		}

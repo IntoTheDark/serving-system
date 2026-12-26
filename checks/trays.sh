@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -eu
 cd "$(dirname "$0")/.."
+python3 -B tools/sync_models.py --check
 out=$(mktemp -d)
 trap 'rm -rf -- "$out"' EXIT
 javac -d "$out" src/main/java/dev/servingsystem/tray/TrayLayout.java checks/TrayLayoutTest.java
@@ -34,14 +35,17 @@ for size, width, depth in [("small", 6, 6), ("medium", 11, 11), ("large", 16, 11
     drop = read(data / "loot_table/blocks" / (name + ".json"))["pools"][0]["entries"][0]
     assert recipe["result"]["id"] == drop["name"] == "serving_system:" + name
 
-states = read(assets / "blockstates/fried_rice_bowl.json")["variants"]
-for servings in range(5):
-    ref = states[f"facing=north,servings={servings}"]["model"]
-    if 0 < servings < 4:
-        assert ref == read(assets / "items" / f"rice_portion_{servings}.json")["model"]["model"]
-    elements = model(ref)["elements"]
-    for axis in (0, 2):
-        assert min(e["from"][axis] for e in elements) == 1
-        assert max(e["to"][axis] for e in elements) == 15
-print("Passed tray dimensions, recipes, loot references and all five bowl footprints")
+dishes = ["fried_rice_bowl"] + Path("tools/meals.txt").read_text().splitlines()
+for base in dishes:
+    item = "rice" if base == "fried_rice_bowl" else base.rsplit("_", 1)[0]
+    states = read(assets / "blockstates" / (base + ".json"))["variants"]
+    for servings, suffix in enumerate(("_leftovers", "_stage1", "_stage2", "_stage3", "")):
+        ref = "serving_system:block/" + base + suffix
+        if 0 < servings < 4:
+            assert ref == read(assets / "items" / f"{item}_portion_{servings}.json")["model"]["model"]
+        for i, facing in enumerate(("north", "east", "south", "west")):
+            variant = states[f"facing={facing},servings={servings}"]
+            assert variant["model"] == ref and variant.get("y", 0) == 90 * i
+        assert model(ref) == read(Path("models") / (base + suffix + ".json"))
+print(f"Passed trays, recipes, loot and {len(dishes)*20} dish variants")
 PY
