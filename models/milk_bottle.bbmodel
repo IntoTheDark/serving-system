@@ -1,0 +1,1418 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "milk_bottle",
+  "parent": "block/block",
+  "java_block_version": "1.21.11",
+  "credit": "Serving System food model",
+  "ambientocclusion": true,
+  "front_gui_light": true,
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "multi_file_ruleset": "",
+  "variable_placeholder_buttons": [],
+  "unhandled_root_fields": {
+    "format_version": "1.21.11",
+    "render_type": "cutout"
+  },
+  "ai_used": true,
+  "ai_agents": "kimi-code",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "bottle_0",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.5,
+        1,
+        4.5
+      ],
+      "to": [
+        11.5,
+        7,
+        11.5
+      ],
+      "autouv": 0,
+      "color": 8,
+      "origin": [
+        0,
+        -3,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0,
+            7,
+            3
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            3.5,
+            3,
+            7,
+            6
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            3.5,
+            6,
+            7,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            7,
+            3.5,
+            10
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            3.5,
+            3.5,
+            0,
+            0
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            3.5,
+            3.5,
+            0,
+            7
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "a98d7110-8a27-83f4-9429-44696b31bf9c"
+    },
+    {
+      "name": "bottle_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        5.5,
+        7,
+        5.5
+      ],
+      "to": [
+        10.5,
+        9,
+        10.5
+      ],
+      "autouv": 0,
+      "color": 8,
+      "origin": [
+        0,
+        -3,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            9.5,
+            6,
+            10.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            5.5,
+            11.5,
+            6.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            7,
+            11.5,
+            8
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            9,
+            5.5,
+            11.5,
+            6.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "c7ffe284-0945-be48-47c7-02f9f3eece2e"
+    },
+    {
+      "name": "bottle_2",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        5.5,
+        0,
+        5.5
+      ],
+      "to": [
+        10.5,
+        1.5,
+        10.5
+      ],
+      "autouv": 0,
+      "color": 6,
+      "origin": [
+        0,
+        -11,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            8,
+            11.5,
+            8.75
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            9,
+            11.5,
+            9.75
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            9.5,
+            0,
+            12,
+            0.75
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            9.5,
+            1,
+            12,
+            1.75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            9.5,
+            2.5,
+            7,
+            5
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "108e317c-4e13-784e-ba05-db3a016303e8"
+    },
+    {
+      "name": "bottle_3",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        1.5,
+        3.5,
+        8
+      ],
+      "to": [
+        5.5,
+        8.5,
+        8
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        3.5,
+        7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            5,
+            9,
+            7.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            7,
+            7.5,
+            9,
+            10
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "cbf41b4d-2b93-0696-c00a-567992275413"
+    },
+    {
+      "name": "bottle_4",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.5,
+        9,
+        4.5
+      ],
+      "to": [
+        11.5,
+        10,
+        5.5
+      ],
+      "autouv": 0,
+      "color": 6,
+      "origin": [
+        0,
+        5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0,
+            6.875,
+            0.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            6.39286,
+            3,
+            6.875,
+            3.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            3.5,
+            6,
+            6.875,
+            6.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            7,
+            0.48214,
+            7.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            3.5,
+            3.5,
+            0,
+            3
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            3.5,
+            6.5,
+            0,
+            7
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "6f5ce896-35bd-219e-a17d-196644e2888c"
+    },
+    {
+      "name": "bottle_5",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.5,
+        9,
+        5.5
+      ],
+      "to": [
+        5.5,
+        10,
+        10.5
+      ],
+      "autouv": 0,
+      "color": 5,
+      "origin": [
+        0,
+        5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.39286,
+            0,
+            6.875,
+            0.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            3.98214,
+            3,
+            6.39286,
+            3.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            3.5,
+            6,
+            3.98214,
+            6.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0.48214,
+            7,
+            2.89286,
+            7.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            3.5,
+            3,
+            3,
+            0.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            3.5,
+            4,
+            3,
+            6.5
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "87e7a813-e32e-f710-719d-aefb29ab9ca9"
+    },
+    {
+      "name": "bottle_6",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        10.5,
+        9,
+        5.5
+      ],
+      "to": [
+        11.5,
+        10,
+        10.5
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0,
+            3.98214,
+            0.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            3.98214,
+            3,
+            6.39286,
+            3.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            6.39286,
+            6,
+            6.875,
+            6.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0.48214,
+            7,
+            2.89286,
+            7.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0.5,
+            3,
+            0,
+            0.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0.5,
+            4,
+            0,
+            6.5
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "f1b49444-7ff9-6328-217c-9e78735518ae"
+    },
+    {
+      "name": "bottle_7",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.5,
+        9,
+        10.5
+      ],
+      "to": [
+        11.5,
+        10,
+        11.5
+      ],
+      "autouv": 0,
+      "color": 8,
+      "origin": [
+        0,
+        5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0,
+            6.875,
+            0.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            3.5,
+            3,
+            3.98214,
+            3.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            3.5,
+            6,
+            6.875,
+            6.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2.89286,
+            7,
+            3.375,
+            7.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            3.5,
+            0.5,
+            0,
+            0
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            3.5,
+            3.5,
+            0,
+            4
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "792da452-08fe-1ca5-9c9f-1d508e0e6dec"
+    },
+    {
+      "name": "bottle_8",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.5,
+        7.5,
+        7.5
+      ],
+      "to": [
+        5.5,
+        8.5,
+        8.5
+      ],
+      "autouv": 0,
+      "color": 7,
+      "origin": [
+        4.5,
+        7.5,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            5,
+            8.5,
+            5.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            7,
+            5,
+            7.5,
+            5.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            7,
+            5,
+            8.5,
+            5.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            7,
+            5,
+            7.5,
+            5.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            5,
+            8.5,
+            5.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            5,
+            8.5,
+            5.5
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "8596d01d-7057-ca11-b962-2f872dd91bb8"
+    },
+    {
+      "name": "bottle_9",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        1.5,
+        5.5,
+        7.5
+      ],
+      "to": [
+        2.5,
+        7.5,
+        8.5
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        3.5,
+        5.5,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8.5,
+            5.5,
+            9,
+            6.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.5,
+            5.5,
+            9,
+            6.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8.5,
+            5.5,
+            9,
+            6.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.5,
+            5.5,
+            9,
+            6.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.5,
+            5.5,
+            9,
+            6
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            5.5,
+            9,
+            6
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "45c153d7-c4fc-f31a-59f7-0a973e179719"
+    },
+    {
+      "name": "bottle_10",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.5,
+        4.5,
+        7.5
+      ],
+      "to": [
+        3.5,
+        5.5,
+        8.5
+      ],
+      "autouv": 0,
+      "color": 4,
+      "origin": [
+        4.5,
+        4.5,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "59b103ef-6dfe-8f20-b7ef-104aa5c5f64f"
+    },
+    {
+      "name": "bottle_11",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        3.5,
+        3.5,
+        7.5
+      ],
+      "to": [
+        4.5,
+        4.5,
+        8.5
+      ],
+      "autouv": 0,
+      "color": 9,
+      "origin": [
+        5.5,
+        3.5,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7.5,
+            5,
+            8,
+            5.5
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2eabfbb6-e383-b556-f240-f610709ab0d9"
+    },
+    {
+      "name": "drink_liquid",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        5,
+        1.5,
+        5
+      ],
+      "to": [
+        11,
+        6.5,
+        11
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            9,
+            6,
+            14
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            9,
+            6,
+            14
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            9,
+            6,
+            14
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            9,
+            6,
+            14
+          ],
+          "texture": 1
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "texture": 1
+        }
+      },
+      "type": "cube",
+      "uuid": "208bbb30-24fd-c17d-615d-0bc74d8477ab"
+    },
+    {
+      "name": "neck_liquid",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade": true,
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        6,
+        6.5,
+        6
+      ],
+      "to": [
+        10,
+        9,
+        10
+      ],
+      "autouv": 0,
+      "color": 1,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            4,
+            10.5
+          ],
+          "texture": 1
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            4,
+            10.5
+          ],
+          "texture": 1
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            4,
+            10.5
+          ],
+          "texture": 1
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            4,
+            10.5
+          ],
+          "texture": 1
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": 1
+        }
+      },
+      "type": "cube",
+      "uuid": "24d91f43-f412-b495-4362-45a44c6c503e"
+    }
+  ],
+  "groups": [],
+  "outliner": [
+    "a98d7110-8a27-83f4-9429-44696b31bf9c",
+    "c7ffe284-0945-be48-47c7-02f9f3eece2e",
+    "108e317c-4e13-784e-ba05-db3a016303e8",
+    "cbf41b4d-2b93-0696-c00a-567992275413",
+    "6f5ce896-35bd-219e-a17d-196644e2888c",
+    "87e7a813-e32e-f710-719d-aefb29ab9ca9",
+    "f1b49444-7ff9-6328-217c-9e78735518ae",
+    "792da452-08fe-1ca5-9c9f-1d508e0e6dec",
+    "8596d01d-7057-ca11-b962-2f872dd91bb8",
+    "45c153d7-c4fc-f31a-59f7-0a973e179719",
+    "59b103ef-6dfe-8f20-b7ef-104aa5c5f64f",
+    "2eabfbb6-e383-b556-f240-f610709ab0d9",
+    "208bbb30-24fd-c17d-615d-0bc74d8477ab",
+    "24d91f43-f412-b495-4362-45a44c6c503e"
+  ],
+  "textures": [
+    {
+      "name": "glass_bottle.png",
+      "path": "W:/codex/serving-system/models/textures/glass_bottle.png",
+      "folder": "",
+      "namespace": "serving_system",
+      "id": "glass",
+      "group": "",
+      "scope": 0,
+      "width": 64,
+      "height": 64,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "ca1fd483-a31a-29dc-5769-e702fa0fd3ad",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEAUlEQVR4AeyYPYsUQRCGZ8dIFBMPEyPBRDHQwFRMDI2EQxB/hIGIZy6IgT/CyAMjUwMxNVBExEhBNBEjUbxAWHmCZ2jK6+vZmdtx9nYOXt7+qu6at6pmeq9+9/X3vA2evf4+T9HGhjWpTdpmbi+ka9P2zUcv5ymqwp9r0z3Sdl2wP/DTjQDnTh6e7YWrFzZmICqizadvvypgX8YGaHfqxJEKOB/ZdfvFm5fPVgAfUrh/I4ADY+HU2bT9+NalWYq+/vYWwHrSyZxD2y/eVyA3H8etXdlzIke7Rfu9BVj0wLGt7y1AKfJjeWAzx4wiG0FvAZb1gGmd01boyH3PX7oAD5++mYPoaO4OwJcE3Hj+c94F8ZwoGGKmWLoA0aGx9WvUBm0do24ANiDWljUmv/38owLu/2D7VZWCPVK47vrxnUrcPXOoagvtc6y/zq9dBlASBPAfAVRGNoKRNYx8Z/Ni1QbcyoB1iEMp3PfKsfuVOL1zr2oL7XPM83G282uVATw8YvvwcM29fDcYTaK1GzAGbAjind66dpy1i+DPk42qC/Y6Az/j/FplAA8f0QhgpGLkUC2FG/AiAfYja0PagThf6h/d2pp1QWnfON8IECfWpd/cA4gSMHI5AYg6yM3H8dx+nJXCrw17g7jPsvpTBqhsLlLO55h7PsjNx3GiCz58/FIB2oBvM/CLo51ZYt/fEPb78pQBbRUkyiCu554PrOHIRtCvC1EGt6+dnwHagL0B2QC065qZ0c9cf8qAnDKOExVAtIDj3hRL7PoSk0XAdTHyZpaZ5Lq+PGWAClpzKi0TFWDf9XLuBul4jKR2svvyHgDxK+A65oC/Wxzvy1MGRAVLNe28dmZOKdK82YF2MfKOswbYlz3H/n7xlAEqaQStXdm3rn3Xy9rZX5T5wgAzQvvY9xz9cV1fPvAZUBKopt5AbqHKd61BogvcnzbgjQ64WwDawK+A7LlmBL4C9+vLUwa0VdBMcL21GCNkpGTuEEA72sD+/+bRZYBCR6Y8UuyXcI0A1CVou7E3Mh1NnaNtDdPeDWZIPM9x2QyLHO269hsBum6w6naNANQlUPnIRsDa98Edty/zpgb2I5sVnhPnh+o3Agx1YOkchZEtscilfdrO1x5U4uiAmeC4By4aUc/VfmgeXQYMLoD/Zc2xNS7rYIy840ZUdnysPGWAkfHXnrVtPxdp7Vadpwww4tZ4LuJ808GqRzz6f+AyID5gqd8IkIt8aYNVn28EWPUH6ep/UQDfDV0PGLtdUYCxP0Bf/xoBjLR3eZk3P+h70FjtGwHG6uCy/ap9+8ve4XO8bIeG3n/KgKEVH9t5UwaMLSJD+zNlwNCKj+28KQPGFpGh/Vn5DOgr2F8AAAD//zUQzsUAAAAGSURBVAMAbUoJzEEzeXQAAAAASUVORK5CYII="
+    },
+    {
+      "name": "milk_bottle.png",
+      "path": "W:/codex/serving-system/models/textures/milk_bottle.png",
+      "folder": "",
+      "namespace": "serving_system",
+      "id": "food",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": true,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "64246ec4-37ad-b4e0-f31e-5905001f9b09",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABSklEQVR4AaSSzysEcRjGn6atXTVpk5OzJP4Sd3fKYffsx5ayivyoJQenFclxSS6OSqZVlpUTJSm5SHKhse0whnne3XdaZkRrmk/fd97nfT/N1BgDqZGP/2DAv1aXsmhkJZcB8SO5p2bnoLBPxiZnJBMBK891oMQSJltfsB0P5NpuBdEwEHCJAU+3amsenN3tHjrN5+BZi0Bw+Vgro5Y5/FO/tuVPdCUdECMWx3HpRPDbcvPV79+SICVrDwpDEei38zw6LLIfghLyPRBBKpODsr5zAEWHF6YnoBQtCwpzEbBoFhEMDWfRSH96HESlG/lFRMFcBCyeKi7azLjA578SCPp6Wn7deX+thGYCgf4HoYl64+KuiqgZEfD1bx5eQLYKBZT3d4X6rhy9HQmQs9MyFAYiYNEsItjOz0O5vTqHotLB9CiU5bVNKMw/AQAA//9EJc3XAAAABklEQVQDANMC36EmduPZAAAAAElFTkSuQmCC"
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        25,
+        40,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        15,
+        30,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "gui": {
+      "rotation": [
+        30,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -8
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    }
+  }
+}
