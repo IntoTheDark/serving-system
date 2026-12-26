@@ -1,0 +1,7 @@
+Serving System 1.6.0 uses assets supplied in Display Delight 1.8.4 for MC 26.4.1
+https://github.com/jkvin114/display-delight-neoforge
+See Display-Delight.txt (LGPL v3) and Farmers-3D.txt (Pder, MIT).
+Resource names have been relocated to serving_system. The bowl, glass bottle
+and tray elements are combined with new meal geometry in five states.
+The serving trays are resized. Textures with the dd_ prefix are unmodified.
+Editable models and exports: https://github.com/IntoTheDark/serving-system/tree/main/models

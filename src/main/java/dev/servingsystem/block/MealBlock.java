@@ -15,8 +15,9 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import vectorwing.farmersdelight.common.block.RotatedFeastBlock;
 
 public final class MealBlock extends RotatedFeastBlock {
-	public static final VoxelShape GLASS = Shapes.or(box(4.5, 0, 4.5, 11.5, 10, 11.5),
-		box(1.5, 3, 7.5, 4.5, 8.5, 8.5));
+	public static final VoxelShape GLASS = Shapes.or(box(4.5, 1, 4.5, 11.5, 7, 11.5),
+		box(5.5, 0, 5.5, 10.5, 9, 10.5), box(4.5, 9, 4.5, 11.5, 10, 11.5),
+		box(1.5, 3.5, 7.5, 4.5, 8.5, 8.5));
 	private final Supplier<Item> meal;
 	public final int kind;
 

@@ -84,7 +84,7 @@ public final class TrayModel extends WrapperBlockStateModel {
 			emitter.pushTransform(quad -> {
 				for (int i = 0; i < 4; i++) {
 					quad.pos(i, x + (quad.x(i) - 0.5F + dx) * scale,
-						1 / 16F + quad.y(i) * scale,
+						2 / 16F + quad.y(i) * scale,
 						z + (quad.z(i) - 0.5F + dz) * scale);
 				}
 				return true;

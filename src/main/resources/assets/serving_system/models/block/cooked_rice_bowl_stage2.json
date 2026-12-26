@@ -1,1250 +1,407 @@
 {
   "parent": "minecraft:block/block",
-  "credit": "Serving System",
+  "render_type": "cutout",
+  "credit": "Serving System / Display Delight 1.8.4 / Farmers 3D",
   "textures": {
+    "dd_bowl": "serving_system:block/dd_bowl",
     "harvest": "serving_system:block/harvest",
-    "particle": "#harvest"
+    "dd_cooked_rice": "serving_system:block/dd_cooked_rice",
+    "particle": "#dd_bowl"
   },
   "elements": [
     {
-      "name": "foot",
+      "name": "bottom",
       "from": [
-        5.5,
+        5,
         0,
-        5.5
-      ],
-      "to": [
-        10.5,
-        0.5,
-        10.5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            0,
-            0,
-            2.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            0,
-            0,
-            2.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            0,
-            0,
-            2.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            0,
-            0,
-            2.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            0,
-            0,
-            2.0,
-            2.0
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            0,
-            0,
-            2.0,
-            2.0
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "basin",
-      "from": [
-        4.75,
-        0.5,
-        4.75
-      ],
-      "to": [
-        11.25,
-        1.0,
-        11.25
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            2.0
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            2.0
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "staves",
-      "from": [
-        5.0,
-        1,
-        4.5
-      ],
-      "to": [
-        11.0,
-        2.5,
-        5.0
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "staves",
-      "from": [
-        4.5,
-        1,
-        4.5
-      ],
-      "to": [
-        5.0,
-        2.5,
-        11.5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "staves",
-      "from": [
-        5.0,
-        1,
-        11.0
-      ],
-      "to": [
-        11.0,
-        2.5,
-        11.5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "staves",
-      "from": [
-        11.0,
-        1,
-        4.5
-      ],
-      "to": [
-        11.5,
-        2.5,
-        11.5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "walnut",
-      "from": [
-        5.0,
-        2.5,
-        4.25
-      ],
-      "to": [
-        11.0,
-        3.25,
-        5.0
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "walnut",
-      "from": [
-        4.25,
-        2.5,
-        4.25
-      ],
-      "to": [
-        5.0,
-        3.25,
-        11.75
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "walnut",
-      "from": [
-        5.0,
-        2.5,
-        11.0
-      ],
-      "to": [
-        11.0,
-        3.25,
-        11.75
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            4,
-            0,
-            6.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "walnut",
-      "from": [
-        11.0,
-        2.5,
-        4.25
-      ],
-      "to": [
-        11.75,
-        3.25,
-        11.75
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            2,
-            0,
-            4.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            2,
-            0,
-            2.5,
-            2.0
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "honey_lip",
-      "from": [
-        5,
-        3.25,
-        4
-      ],
-      "to": [
-        11,
-        4.0,
-        5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            8,
-            0,
-            10.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "honey_lip",
-      "from": [
-        4,
-        3.25,
         5
       ],
       "to": [
-        5,
-        4.0,
+        11,
+        1,
         11
       ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          0,
+          8
+        ]
+      },
       "faces": {
         "north": {
           "uv": [
-            6,
+            16,
             0,
-            6.5,
-            0.5
+            8,
+            1
           ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            0.5
-          ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "east": {
           "uv": [
-            6,
-            0,
-            8.0,
-            0.5
+            15,
+            8,
+            16,
+            0
           ],
-          "texture": "#harvest"
+          "rotation": 270,
+          "texture": "#dd_bowl"
+        },
+        "south": {
+          "uv": [
+            8,
+            7,
+            16,
+            8
+          ],
+          "texture": "#dd_bowl"
         },
         "west": {
           "uv": [
-            6,
+            9,
             0,
-            8.0,
-            0.5
+            8,
+            8
           ],
-          "texture": "#harvest"
+          "rotation": 270,
+          "texture": "#dd_bowl"
         },
         "up": {
           "uv": [
-            8,
             0,
-            8.5,
-            2.0
+            0,
+            8,
+            8
           ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "down": {
           "uv": [
-            6,
-            0,
-            6.5,
-            2.0
+            8,
+            8,
+            16,
+            0
           ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         }
       }
     },
     {
-      "name": "honey_lip",
-      "from": [
-        5,
-        3.25,
-        11
-      ],
-      "to": [
-        11,
-        4.0,
-        12
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            8,
-            0,
-            10.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            6,
-            0,
-            8.0,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "honey_lip",
+      "name": "west",
       "from": [
         11,
-        3.25,
+        1,
         5
       ],
       "to": [
         12,
-        4.0,
+        4,
         11
       ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          14,
+          1,
+          8
+        ]
+      },
       "faces": {
         "north": {
           "uv": [
-            6,
-            0,
-            6.5,
-            0.5
+            8,
+            12,
+            9,
+            16
           ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            6,
-            0,
-            6.5,
-            0.5
-          ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "east": {
           "uv": [
-            6,
-            0,
-            8.0,
-            0.5
+            16,
+            12,
+            8,
+            16
           ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
+        },
+        "south": {
+          "uv": [
+            15,
+            12,
+            16,
+            16
+          ],
+          "texture": "#dd_bowl"
         },
         "west": {
           "uv": [
-            6,
-            0,
-            8.0,
-            0.5
+            8,
+            8,
+            16,
+            12
           ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
+        },
+        "up": {
+          "uv": [
+            16,
+            13,
+            8,
+            12
+          ],
+          "rotation": 270,
+          "texture": "#dd_bowl"
+        },
+        "down": {
+          "uv": [
+            8,
+            13,
+            16,
+            14
+          ],
+          "rotation": 270,
+          "texture": "#dd_bowl"
+        }
+      }
+    },
+    {
+      "name": "north",
+      "from": [
+        5,
+        1,
+        4
+      ],
+      "to": [
+        11,
+        4,
+        5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          1,
+          2
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            12,
+            0,
+            16
+          ],
+          "texture": "#dd_bowl"
+        },
+        "east": {
+          "uv": [
+            7,
+            12,
+            8,
+            16
+          ],
+          "texture": "#dd_bowl"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#dd_bowl"
+        },
+        "west": {
+          "uv": [
+            0,
+            12,
+            1,
+            16
+          ],
+          "texture": "#dd_bowl"
+        },
+        "up": {
+          "uv": [
+            0,
+            12,
+            8,
+            13
+          ],
+          "texture": "#dd_bowl"
+        },
+        "down": {
+          "uv": [
+            0,
+            15,
+            8,
+            16
+          ],
+          "texture": "#dd_bowl"
+        }
+      }
+    },
+    {
+      "name": "east",
+      "from": [
+        4,
+        1,
+        5
+      ],
+      "to": [
+        5,
+        4,
+        11
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          1,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            12,
+            1,
+            16
+          ],
+          "texture": "#dd_bowl"
+        },
+        "east": {
+          "uv": [
+            8,
+            8,
+            0,
+            12
+          ],
+          "texture": "#dd_bowl"
+        },
+        "south": {
+          "uv": [
+            7,
+            12,
+            8,
+            16
+          ],
+          "texture": "#dd_bowl"
+        },
+        "west": {
+          "uv": [
+            0,
+            12,
+            8,
+            16
+          ],
+          "texture": "#dd_bowl"
         },
         "up": {
           "uv": [
             8,
+            12,
             0,
-            8.5,
-            2.0
+            13
           ],
-          "texture": "#harvest"
+          "rotation": 270,
+          "texture": "#dd_bowl"
         },
         "down": {
           "uv": [
-            6,
             0,
-            6.5,
-            2.0
+            15,
+            8,
+            16
           ],
-          "texture": "#harvest"
+          "rotation": 270,
+          "texture": "#dd_bowl"
         }
       }
     },
     {
-      "name": "join",
+      "name": "south",
       "from": [
-        4,
-        3.25,
-        4
-      ],
-      "to": [
         5,
-        4.0,
-        5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            10,
-            0,
-            10.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "join",
-      "from": [
-        4,
-        3.25,
+        1,
         11
       ],
       "to": [
-        5,
-        4.0,
+        11,
+        4,
         12
       ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          1,
+          14
+        ]
+      },
       "faces": {
         "north": {
           "uv": [
-            4,
-            0,
-            4.5,
-            0.5
+            16,
+            8,
+            8,
+            12
           ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "east": {
           "uv": [
-            4,
-            0,
-            4.5,
-            0.5
+            15,
+            12,
+            16,
+            16
           ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            10,
-            0,
-            10.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "join",
-      "from": [
-        11,
-        3.25,
-        4
-      ],
-      "to": [
-        12,
-        4.0,
-        5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "south": {
           "uv": [
-            4,
-            0,
-            4.5,
-            0.5
+            8,
+            12,
+            16,
+            16
           ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "west": {
           "uv": [
-            4,
-            0,
-            4.5,
-            0.5
+            8,
+            12,
+            9,
+            16
           ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "up": {
           "uv": [
-            10,
-            0,
-            10.5,
-            0.5
+            8,
+            12,
+            16,
+            13
           ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         },
         "down": {
           "uv": [
-            4,
-            0,
-            4.5,
-            0.5
+            8,
+            13,
+            16,
+            14
           ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "join",
-      "from": [
-        11,
-        3.25,
-        11
-      ],
-      "to": [
-        12,
-        4.0,
-        12
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            10,
-            0,
-            10.5,
-            0.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            4,
-            0,
-            4.5,
-            0.5
-          ],
-          "texture": "#harvest"
+          "texture": "#dd_bowl"
         }
       }
     },
@@ -1300,11 +457,11 @@
         "up": {
           "uv": [
             0,
-            10,
-            2.0,
-            12.0
+            0,
+            6,
+            6
           ],
-          "texture": "#harvest"
+          "texture": "#dd_cooked_rice"
         },
         "down": {
           "uv": [
@@ -1322,218 +479,11 @@
       "from": [
         5.5,
         2.5,
-        6
-      ],
-      "to": [
-        7.5,
-        3.0,
-        8
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            0,
-            10,
-            0.75,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            0,
-            10,
-            0.75,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            0,
-            10,
-            0.75,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            0,
-            10,
-            0.75,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            0,
-            10,
-            0.75,
-            10.75
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            0,
-            10,
-            0.75,
-            10.75
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "grain",
-      "from": [
-        5.5,
-        3.0,
-        6
-      ],
-      "to": [
-        6.0,
-        3.25,
-        6.5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            6,
-            10,
-            6.5,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            6,
-            10,
-            6.5,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            6,
-            10,
-            6.5,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            6,
-            10,
-            6.5,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            6,
-            10,
-            6.5,
-            10.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            6,
-            10,
-            6.5,
-            10.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "dice",
-      "from": [
-        6.5,
-        3.0,
-        7
-      ],
-      "to": [
-        7.25,
-        3.375,
-        7.75
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            0,
-            2,
-            0.5,
-            2.5
-          ],
-          "texture": "#harvest"
-        },
-        "south": {
-          "uv": [
-            0,
-            2,
-            0.5,
-            2.5
-          ],
-          "texture": "#harvest"
-        },
-        "east": {
-          "uv": [
-            0,
-            2,
-            0.5,
-            2.5
-          ],
-          "texture": "#harvest"
-        },
-        "west": {
-          "uv": [
-            0,
-            2,
-            0.5,
-            2.5
-          ],
-          "texture": "#harvest"
-        },
-        "up": {
-          "uv": [
-            0,
-            2,
-            0.5,
-            2.5
-          ],
-          "texture": "#harvest"
-        },
-        "down": {
-          "uv": [
-            0,
-            2,
-            0.5,
-            2.5
-          ],
-          "texture": "#harvest"
-        }
-      }
-    },
-    {
-      "name": "mound",
-      "from": [
-        8.5,
-        2.5,
-        8.5
+        5.5
       ],
       "to": [
         10.5,
-        3.0,
+        3.25,
         10.5
       ],
       "faces": {
@@ -1541,7 +491,7 @@
           "uv": [
             0,
             10,
-            0.75,
+            2.0,
             10.5
           ],
           "texture": "#harvest"
@@ -1550,7 +500,7 @@
           "uv": [
             0,
             10,
-            0.75,
+            2.0,
             10.5
           ],
           "texture": "#harvest"
@@ -1559,7 +509,7 @@
           "uv": [
             0,
             10,
-            0.75,
+            2.0,
             10.5
           ],
           "texture": "#harvest"
@@ -1568,7 +518,7 @@
           "uv": [
             0,
             10,
-            0.75,
+            2.0,
             10.5
           ],
           "texture": "#harvest"
@@ -1576,18 +526,18 @@
         "up": {
           "uv": [
             0,
-            10,
-            0.75,
-            10.75
+            0,
+            6,
+            6
           ],
-          "texture": "#harvest"
+          "texture": "#dd_cooked_rice"
         },
         "down": {
           "uv": [
             0,
             10,
-            0.75,
-            10.75
+            2.0,
+            12.0
           ],
           "texture": "#harvest"
         }
@@ -1596,14 +546,14 @@
     {
       "name": "grain",
       "from": [
-        8.5,
-        3.0,
-        9.0
+        5.75,
+        3.25,
+        5.75
       ],
       "to": [
-        9.0,
-        3.25,
-        9.5
+        6.5,
+        3.625,
+        7.25
       ],
       "faces": {
         "north": {
@@ -1663,16 +613,154 @@
       }
     },
     {
-      "name": "dice",
+      "name": "grain",
+      "from": [
+        6.75,
+        3.25,
+        6.25
+      ],
+      "to": [
+        7.5,
+        3.75,
+        7.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            2.5
+          ],
+          "texture": "#harvest"
+        },
+        "south": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            2.5
+          ],
+          "texture": "#harvest"
+        },
+        "east": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            2.5
+          ],
+          "texture": "#harvest"
+        },
+        "west": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            2.5
+          ],
+          "texture": "#harvest"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            2.5
+          ],
+          "texture": "#harvest"
+        },
+        "down": {
+          "uv": [
+            0,
+            2,
+            0.5,
+            2.5
+          ],
+          "texture": "#harvest"
+        }
+      }
+    },
+    {
+      "name": "grain",
+      "from": [
+        8.5,
+        3.25,
+        8.5
+      ],
+      "to": [
+        9.25,
+        3.625,
+        10.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            10,
+            6.5,
+            10.5
+          ],
+          "texture": "#harvest"
+        },
+        "south": {
+          "uv": [
+            6,
+            10,
+            6.5,
+            10.5
+          ],
+          "texture": "#harvest"
+        },
+        "east": {
+          "uv": [
+            6,
+            10,
+            6.5,
+            10.5
+          ],
+          "texture": "#harvest"
+        },
+        "west": {
+          "uv": [
+            6,
+            10,
+            6.5,
+            10.5
+          ],
+          "texture": "#harvest"
+        },
+        "up": {
+          "uv": [
+            6,
+            10,
+            6.5,
+            10.5
+          ],
+          "texture": "#harvest"
+        },
+        "down": {
+          "uv": [
+            6,
+            10,
+            6.5,
+            10.5
+          ],
+          "texture": "#harvest"
+        }
+      }
+    },
+    {
+      "name": "grain",
       "from": [
         9.5,
-        3.0,
-        9.5
+        3.25,
+        9.0
       ],
       "to": [
         10.25,
-        3.375,
-        10.25
+        3.75,
+        9.75
       ],
       "faces": {
         "north": {

@@ -18,3 +18,9 @@
 原创贴图 models/textures/harvest.png 是一张 64 × 64 的共享图集，UV 使用 0 到 16 的坐标。每格为 8 × 8 像素，对应 UV 宽高 2。前一行是木材和包边，其余区域为食材和玻璃。修改图集时请同步检查引用相同色块的其他餐饮。模型保持碗宽 8、盘宽 14、饮品含把手宽 10，托盘摆放时按各自宽度等比缩放。
 
 运行 python3 checks/model_geometry.py 可单独复核这组模型的连接、重叠、UV、贴图和满份工程一致性。此项检查针对当前未旋转的长方体及共享图集。若后续模型使用旋转或多个材质，请相应调整检查。
+
+## 1.6.0 容器和贴图
+
+当前版本使用用户提供的 Display Delight 1.8.4（26.4.1）资源。碗来自 bowl，带柄玻璃瓶来自 glass_bottle_base，盘装菜底板来自 bacon_and_eggs 的 tray 元素。三种手持托盘沿用这个元素的 UV 和厚度，宽深按格位布局缩放。托盘承托面高度为 2，修改时请同步检查 TrayModel 和 TrayBlock。
+
+dd_ 开头的 PNG 来自原包，保留原图及透明通道。食物另外使用 harvest 图集。所有贴图引用都已迁入 serving_system 命名空间，无需安装 Display Delight。来源和许可见 src/main/resources/licenses。瓶柄为双面平面，杯中液体和玻璃的包围盒可相交。运行 python3 checks/model_geometry.py 核对模板、各阶段食物之间的重叠、工程贴图和 UV。

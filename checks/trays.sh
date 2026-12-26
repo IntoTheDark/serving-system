@@ -30,7 +30,7 @@ for size, width, depth in [("small", 6, 6), ("medium", 11, 11), ("large", 16, 11
     assert block == read(assets / "items" / (name + ".json"))["model"]["model"]
     base = model(block)["elements"][0]
     assert base["from"] == [8 - width / 2, 0, 8 - depth / 2]
-    assert base["to"] == [8 + width / 2, 1, 8 + depth / 2]
+    assert base["to"] == [8 + width / 2, 2, 8 + depth / 2]
     recipe = read(data / "recipe" / (name + ".json"))
     drop = read(data / "loot_table/blocks" / (name + ".json"))["pools"][0]["entries"][0]
     assert recipe["result"]["id"] == drop["name"] == "serving_system:" + name
